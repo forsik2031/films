@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Document</title>
+    <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+
+<div class="app">
+    <aside class="sidebar">
+        <h2 class="logo">WATCH</h2>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#">Like</a>
+            <a href="#">Trends</a>
+            <a href="#">Soon</a>
+        </nav>
+    </aside>
+
+    <main class="main">
+        <div class="search-box">
+            <input type="text" id="search" placeholder="Поиск фильмов...">
+        </div>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="badge">News</span>
+                <h1>Spider-Man: Into the Spider-Verse</h1>
+                <p>2018 | Анимация, Экшн | Full HD</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary">watch</button>
+                    <button class="btn-like"></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-header">
+                <h3>reccomandaion</h3>
+                <span id="count"></span>
+            </div>
+            <div class="films" id="filmsContainer">
+                </div>
+            <div id="notFound" class="hidden">no results</div>
+        </section>
+    </main>
+</div>
+
+<script src="./app.js"></script>
+</body>
+</html>

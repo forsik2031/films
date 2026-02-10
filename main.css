@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: #0b0b0b;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    color: #fff;
+
+}
+
+.app { 
+    display: flex;
+    height: 100vh; 
+}
+
+
+.sidebar {
+    width: 260px;
+    background: #111;
+    padding: 30px 20px;
+    border-right: 1px solid #222;
+}
+
+.logo {
+    color: #7b4cff;
+    letter-spacing: 4px;
+    margin-bottom: 40px;
+    padding-left: 10px;
+}
+
+.sidebar nav a {
+    display: block;
+    padding: 12px 15px;
+    color: #888;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+
+
+
+.main {
+    flex: 1;
+    overflow-y: auto; 
+    padding-bottom: 50px; }
+
+.search-box {
+    padding: 30px 40px 20px 40px;
+    background: #0b0b0b;
+    border-bottom: 1px solid #222;
+}
+
+.search-box input {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    background: #1a1a1a;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.search-box input:focus { border-color: #7b4cff; outline: none; }
+
+.hero {
+    height: 450px;
+    background:  url('Rectangle\ 201.png') center/cover;
+    display: flex;
+    align-items: flex-end;
+    padding: 60px;
+}
+
+.badge { 
+    background: #7b4cff; 
+    padding: 4px 12px;
+    border-radius: 4px; 
+    font-size: 12px; }
+
+
+.section {
+     padding: 40px;
+     }
+
+.section-header {
+     display: flex; 
+     justify-content: 
+     space-between; 
+     align-items: center;
+      margin-bottom: 25px;
+     }
+
+.films {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 25px;
+}
+
+.film {
+    background: #ffffff;
+    color: #0b0b0b;
+    border-radius: 15px;
+    overflow: hidden;
+  
+    cursor: pointer;
+   
+}
+
+
+.film img {
+     width: 100%; 
+     aspect-ratio: 2/3;
+    object-fit: cover; 
+    }
+
+.film-info {
+     padding: 15px;
+
+     }
+
+.film-info h4 { 
+    margin: 0 0 5px;
+    font-size: 15px;
+    white-space: nowrap;
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+
+    }
+
+.film-info span {
+     color: #7b4cff; 
+     font-size: 13px; 
+     font-weight: bold;
+     }
+
+.hidden {
+     display: none; 
+    }
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
